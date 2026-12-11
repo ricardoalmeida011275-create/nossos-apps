@@ -1,0 +1,27 @@
+{
+  "versao": 1,
+  "atualizado": "2026-12-10",
+  "apps": [
+    {
+      "id": "rota-liberada",
+      "nome": "Rota Liberada",
+      "descricao": "GPS de caminhão que respeita as restrições de São Paulo (ZMRC, rodízio e horários).",
+      "icone": "https://ricardoalmeida011275-create.github.io/nossos-apps/icones/rota-liberada.png",
+      "link": "https://ricardoalmeida011275-create.github.io/gps-caminhao-sp/"
+    },
+    {
+      "id": "controle-financeiro",
+      "nome": "Controle Financeiro Top",
+      "descricao": "Controle financeiro para preguiçoso: o app registra sozinho seus gastos e entradas (Android).",
+      "icone": "https://ricardoalmeida011275-create.github.io/nossos-apps/icones/financeiro.png",
+      "link": "https://financeiro.topvtrine.com/"
+    },
+    {
+      "id": "controle-medicamentos",
+      "nome": "Controle de Medicamentos Top",
+      "descricao": "Agenda de remédios com alarme, estoque e aviso para a família. Letra grande, fácil de usar.",
+      "icone": "https://ricardoalmeida011275-create.github.io/nossos-apps/icones/controle-medicamentos.png",
+      "link": "https://ricardoalmeida011275-create.github.io/controle-medicamentos/"
+    }
+  ]
+}
